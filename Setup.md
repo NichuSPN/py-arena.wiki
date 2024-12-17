@@ -1,22 +1,32 @@
-### Using pip to install from GitHub
+# 🚀 Setup Guide for **Arena**
 
-To install the latest version directly from GitHub, run the following:
+Follow the instructions below to install and set up **Arena**.
+
+---
+
+## 📦 Installing via pip from GitHub 
+
+To install the latest version of **Arena** directly from GitHub, run the following command:
 
 ```bash
 pip install git+https://github.com/NichuSPN/py-arena.git
 ```
+---
 
-### If you want to add it to the requirements.txt file, use this:
+## 📋 Adding to requirements.txt
+
+If you want to include Arena in your project’s `requirements.txt` file, add the following line:
 
 ```
 arena @ git+https://github.com/NichuSPN/py-arena.git
 ```
 
-### Downloading from GitHub
+---
 
-To use the `arena` package, you can download it directly from GitHub. Follow these steps:
+## 🔻 Downloading and Installing Manually
 
-1. **Clone the Repository**: Use `git` to clone the repository to your local machine.
+To manually download and install Arena from GitHub, follow these steps:
+1. **Clone the Repository**: Use git to clone the repository to your local machine:
 
    ```bash
    git clone https://github.com/NichuSPN/arena.git
@@ -25,7 +35,7 @@ To use the `arena` package, you can download it directly from GitHub. Follow the
 2. **Navigate to the Project Directory**:
 
    ```bash
-   cd arena
+   cd py-arena
    ```
 
 3. **Install the Package**: Install the package using `pip`. This will install the package and its dependencies.
@@ -33,3 +43,14 @@ To use the `arena` package, you can download it directly from GitHub. Follow the
    ```bash
    pip install .
    ```
+
+---
+
+## 🧪 Verifying the Installation
+
+After installation, verify that **Arena** is installed successfully by running:
+
+```python
+python -c "import arena; print('Arena package installed successfully!')"
+```
+If you see the success message, you’re ready to go! 🎉
