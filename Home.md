@@ -24,14 +24,22 @@ Thus, **py-arena** was born. It leverages:
 
 ---
 
+## About Streamlit
+
+[Streamlit](https://streamlit.io) is an open-source Python framework for building data-driven frontends and dashboards quickly. It allows developers to build interactive applications entirely with Python.  
+- 🚀 **Best for**: Rapid Metric Dashboards and simple Python-based tools.  
+- 🔗 **Docs**: [Streamlit Documentation](https://docs.streamlit.io)
+
+---
+
 ## Tools and Libraries Used
 
 Here’s a quick introduction to the libraries that made **py-arena** possible, along with references to explore them further:
 
-### 1. **Streamlit**  
-[Streamlit](https://streamlit.io) is an open-source Python framework for building data-driven frontends and dashboards quickly. It allows developers to build interactive applications entirely with Python.  
-- 🚀 **Best for**: Rapid Metric Dashboards and simple Python-based tools.  
-- 🔗 **Docs**: [Streamlit Documentation](https://docs.streamlit.io)
+### 1. **requests**  
+[requests](https://pypi.org/project/requests/) is a simple yet powerful library for making HTTP requests in Python. It simplifies interacting with APIs.  
+- 🚀 **Best for**: Handling REST API calls.  
+- 🔗 **Docs**: [Requests Documentation](https://requests.readthedocs.io/en/latest/)
 
 ### 2. **psycopg2**  
 [psycopg2](https://pypi.org/project/psycopg2/) is the most popular PostgreSQL database adapter for Python. It enables efficient and secure interaction with PostgreSQL databases.  
@@ -47,11 +55,6 @@ Here’s a quick introduction to the libraries that made **py-arena** possible, 
 [mysql-connector-python](https://pypi.org/project/mysql-connector-python/) is an official MySQL database driver for Python. It enables easy interaction with MySQL databases.  
 - 🚀 **Best for**: Connecting and querying MySQL databases.  
 - 🔗 **Docs**: [MySQL Connector Documentation](https://dev.mysql.com/doc/connector-python/en/)
-
-### 5. **requests**  
-[requests](https://pypi.org/project/requests/) is a simple yet powerful library for making HTTP requests in Python. It simplifies interacting with APIs.  
-- 🚀 **Best for**: Handling REST API calls.  
-- 🔗 **Docs**: [Requests Documentation](https://requests.readthedocs.io/en/latest/)
 
 ---
 
