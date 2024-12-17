@@ -54,3 +54,7 @@ After installation, verify that **Arena** is installed successfully by running:
 python -c "import arena; print('Arena package installed successfully!')"
 ```
 If you see the success message, you’re ready to go! 🎉
+
+---
+
+**Next:** Not sure where to start? Try this simple example out from [py-arena-example](https://github.com/NichuSPN/py-arena/wiki/Trying-out-py%E2%80%90arena)
