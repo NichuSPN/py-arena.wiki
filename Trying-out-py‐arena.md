@@ -86,4 +86,4 @@ Use this project as a starting point to explore py-arena and integrate it into y
 
 ---
 
-
+**Next:** Move forward with trying out how py-arena works with Streamlit from [py-arena-streamlit-example](https://github.com/NichuSPN/py-arena/wiki/Trying-out-py%E2%80%90arena-with-Streamlit)
