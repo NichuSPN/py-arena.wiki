@@ -62,12 +62,3 @@ Here’s a quick introduction to the libraries that made **py-arena** possible, 
 
 Stay tuned for further updates, and feel free to explore the code and contribute! 🎉
 
----
-
-### Get Started 🚀  
-To begin, check out [ARENA - Getting Started](https://github.com/NichuSPN/py-arena/wiki/ARENA) and explore the project in action.
-
----
-
-Happy coding! 🐍  
-
